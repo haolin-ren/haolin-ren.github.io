@@ -1,6 +1,6 @@
 # Haolin Ren — Academic Homepage
 
-Minimalist static academic homepage for GitHub Pages (`index.html` + `style.css`, zero build step).
+Minimalist static academic homepage hosted on GitHub Pages at [https://haolin-ren.github.io/](https://haolin-ren.github.io/) (`index.html` + `style.css`, zero build step).
 
 ## Local Preview
 
@@ -13,4 +13,4 @@ Then open `http://localhost:8000`.
 ## Updating Content
 
 - Edit `index.html` directly to update bio paragraphs, contact info, or publications.
-- All asset paths are relative (`style.css`), so the site works identically whether hosted at `https://haolin-ren.github.io/haolin.github.io/` or at the root URL `https://haolin-ren.github.io/` (if this repository is renamed to `haolin-ren.github.io` in GitHub Settings).
+- Edit `style.css` to adjust typography, colors, or spacing.
